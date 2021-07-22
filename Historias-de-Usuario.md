@@ -1,1 +1,1 @@
-COmo usuario deseo poder seleccionar el archivo de texto para asi poder enviarlo al servidor y que este seguro.Espero que si un disco falle igual pueda obtener mi archivo.La interfaz grafica sea facil de manejar
+Como usuario deseo poder seleccionar el archivo de texto para asi poder enviarlo al servidor y que este seguro.Espero que si un disco falle igual pueda obtener mi archivo.La interfaz grafica sea facil de manejar
