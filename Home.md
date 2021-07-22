@@ -8,15 +8,15 @@
 
 Tarea Programada y Investigacion 
 
-**Profesor:**
-<br> Dr. Antonio González Torres
-<br> Jason Leitón Jiménez
+**Profesor:**<br>
+&nbsp;&nbsp;&nbsp; Dr. Antonio González Torres <br>
+&nbsp;&nbsp;&nbsp; Jason Leitón Jiménez <br>
 
 **Integrantes:**
 
-<br> Androw Meza Fernandez / B74780
+&nbsp;&nbsp;&nbsp; Androw Meza Fernandez / B74780
 
-<br> Raquel Ramírez Brenes / B76152
+&nbsp;&nbsp;&nbsp; Raquel Ramírez Brenes / B76152
 
 
 Año
